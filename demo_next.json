@@ -1,0 +1,56 @@
+{
+    "Metropolitan": [
+        {
+            "83480": {
+                "name": "4",
+                "film_title": "TRAINSPOTTING - V.O.S.",
+                "film_notes": "",
+                "film_critics": "",
+                "playbill_url": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/83480/451b5236-3b16-46bd-9966-d8c2a55fc428.jpg",
+                "start": "2026-10-21T20:00:00.000+02:00",
+                "ends": "2026-10-21T21:33:00.000+02:00",
+                "opens": "2026-10-21T19:59:30.000+02:00",
+                "total_seats": 146,
+                "free_seats": 127,
+                "pre_time": 0,
+                "matine": false,
+                "now_entering": null
+            }
+        },
+        {
+            "85824": {
+                "name": "7 SALAVIP",
+                "film_title": "SE AMI QUALCUNO DILLO",
+                "film_notes": "",
+                "film_critics": "",
+                "playbill_url": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/85824/18cfab8e-16ec-43d5-ad37-5b8a7e9f4556.jpg",
+                "start": "2026-10-21T20:00:00.000+02:00",
+                "ends": "2026-10-21T21:51:00.000+02:00",
+                "opens": "2026-10-21T19:59:30.000+02:00",
+                "total_seats": 125,
+                "free_seats": 121,
+                "pre_time": 0,
+                "matine": false,
+                "now_entering": null
+            }
+        },
+        {
+            "83909": {
+                "name": "2",
+                "film_title": "POSSIBLE LOVE - V.O.S.",
+                "film_notes": "Vincitore del Leone d’Argento (Gran Premio della Giuria) e del Premio FIPRESCI all’83ª Mostra Internazionale d’Arte Cinematografica di Venezia. Dal regista dell’acclamato 'Burning - L'amore brucia'. In esclusiva a Roma al Cinema Nuovo Olimpia",
+                "film_critics": "",
+                "playbill_url": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/83909/49dba430-d923-4e7a-8fa9-3cf82ac8c8a4.jpg",
+                "start": "2026-10-21T20:30:00.000+02:00",
+                "ends": "2026-10-21T23:14:00.000+02:00",
+                "opens": "2026-10-21T20:29:30.000+02:00",
+                "total_seats": 74,
+                "free_seats": 73,
+                "pre_time": 0,
+                "matine": true,
+                "now_entering": null
+            }
+        }
+    ],
+    "suspended_tickets": 0
+}

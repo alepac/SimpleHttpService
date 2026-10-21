@@ -1,0 +1,134 @@
+{
+    "films": [
+        {
+            "age": "14",
+            "cast": "Ewan Mc Gregor, Ewen Bremner, Jonny Lee Miller, Kevin Mc Kidd, Robert Carlyle",
+            "cinetel_code": "00022636",
+            "country": "GB",
+            "director": "Danny Boyle",
+            "display_release_date": "19/10/2026",
+            "film_occupations": [
+                {
+                    "busy": 19,
+                    "matine": false,
+                    "pre_time": 0,
+                    "projection_url": "https://metropolitan.ccroma.18tickets.it//film/trainspotting-ried-v-o-_1996/990658#sala",
+                    "public_id": "e75fd129-0ae8-484f-853d-c2ff3cd3df9c",
+                    "start": "2026-10-21T20:00:00+02:00",
+                    "theater_name": "4",
+                    "total": 146
+                }
+            ],
+            "film_url": "https://ccroma.18tickets.it/film/83480",
+            "genre": ", Drammatico, Crime",
+            "id": 83480,
+            "is3D": false,
+            "length": 93,
+            "playbill_mini_path": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/83480/451b5236-3b16-46bd-9966-d8c2a55fc428.jpg",
+            "playbill_path": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/83480/home_451b5236-3b16-46bd-9966-d8c2a55fc428.jpg",
+            "plot": "Trainspotting torna in sala dopo 30 anni restaurato in 4K, un film che cambiò la storia del cinema, diventato un manifesto sociale e un culto transgenerazionale. Ambientato nella Scozia degli anni Novanta, il film racconta un paese invaso dalle dipendenze, in un contesto storico caratterizzato da una forte crisi economica, politica e culturale. Al centro della storia c’è un giovanissimo Ewan McGregor che cerca di sottrarsi alla dipendenza dall’eroina e a un ambiente segnato da precarietà, eccessi e autodistruzione.",
+            "technologies": [
+                "Versione Originale Sottotitolata",
+                "FILM EVENTO",
+                "V.M. 14 anni",
+                "VERSIONE RESTAURATA"
+            ],
+            "title": "TRAINSPOTTING - V.O.S.",
+            "url_trailer": "VL2ByoxpacY"
+        },
+        {
+            "age": "10",
+            "cast": "Jeon Do Yeon, Sul Kyung Gu, Zo In Sung, Cho Yeo Jeong",
+            "cinetel_code": "00022324",
+            "country": "KR",
+            "director": "Lee Chang Dong",
+            "display_release_date": "21/10/2026",
+            "film_occupations": [
+                {
+                    "busy": 0,
+                    "matine": false,
+                    "pre_time": 0,
+                    "projection_url": "https://metropolitan.ccroma.18tickets.it//film/possible-love-ga-neung-han-sa-rang-_2026/994496#sala",
+                    "public_id": "59a81315-a9e5-44b9-ac79-4eb53e193794",
+                    "start": "2026-10-22T20:30:00+02:00",
+                    "theater_name": "2",
+                    "total": 74
+                },
+                {
+                    "busy": 1,
+                    "matine": false,
+                    "pre_time": 0,
+                    "projection_url": "https://metropolitan.ccroma.18tickets.it//film/possible-love-ga-neung-han-sa-rang-_2026/993763#sala",
+                    "public_id": "dcd72738-da6c-4b88-bbee-ab839a31b753",
+                    "start": "2026-10-21T20:30:00+02:00",
+                    "theater_name": "2",
+                    "total": 74
+                }
+            ],
+            "film_url": "https://ccroma.18tickets.it/film/83909",
+            "genre": ", Drammatico",
+            "id": 83909,
+            "is3D": false,
+            "length": 164,
+            "playbill_mini_path": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/83909/49dba430-d923-4e7a-8fa9-3cf82ac8c8a4.jpg",
+            "playbill_path": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/83909/home_49dba430-d923-4e7a-8fa9-3cf82ac8c8a4.jpg",
+            "plot": "Due coppie sposate, due mondi che si incontrano attraverso la macchina da presa: un lavoratore licenziato e sua moglie, una documentarista e suo marito. Mentre collaborano alla realizzazione di un film, le loro strade si intrecciano, rivelando differenze profonde e desideri inconfessati, costringendoli ad affrontare verità scomode sull'amore e sull'impegno.",
+            "technologies": [
+                "Versione Originale Sottotitolata"
+            ],
+            "title": "POSSIBLE LOVE - V.O.S.",
+            "url_trailer": "nEVXK29ed94"
+        },
+        {
+            "age": "6",
+            "cast": "Edoardo Leo, Claudia Gerini, Giovanna Mezzogiorno, Biagio Venditti, Daniela Virgilio, Pietro De Silva, Thomas Trabacchi, Clemente Pernarella, Luisa De Santis, Antonia Di Francesco",
+            "cinetel_code": "00022357",
+            "country": "IT",
+            "director": "Marco Bonini",
+            "display_release_date": "15/10/2026",
+            "film_occupations": [
+                {
+                    "busy": 0,
+                    "matine": false,
+                    "pre_time": 0,
+                    "projection_url": "https://metropolitan.ccroma.18tickets.it//film/se-ami-qualcuno-dillo_2026-0f96e448-17ae-4517-a532-994d5fe1bb31/994503#sala",
+                    "public_id": "15e47aa8-6d7d-405c-b0eb-e1933610f639",
+                    "start": "2026-10-22T16:15:00+02:00",
+                    "theater_name": "1",
+                    "total": 70
+                },
+                {
+                    "busy": 4,
+                    "matine": false,
+                    "pre_time": 0,
+                    "projection_url": "https://metropolitan.ccroma.18tickets.it//film/se-ami-qualcuno-dillo_2026-0f96e448-17ae-4517-a532-994d5fe1bb31/993280#sala",
+                    "public_id": "e9a08d35-4c0e-4af5-bfe7-c0c193e237c6",
+                    "start": "2026-10-21T20:00:00+02:00",
+                    "theater_name": "7 SALAVIP",
+                    "total": 125
+                },
+                {
+                    "busy": 0,
+                    "matine": false,
+                    "pre_time": 0,
+                    "projection_url": "https://metropolitan.ccroma.18tickets.it//film/se-ami-qualcuno-dillo_2026-0f96e448-17ae-4517-a532-994d5fe1bb31/994502#sala",
+                    "public_id": "e1227b0f-fe9f-464e-b164-f4504ce1d7fe",
+                    "start": "2026-10-22T18:30:00+02:00",
+                    "theater_name": "7 SALAVIP",
+                    "total": 125
+                }
+            ],
+            "film_url": "https://ccroma.18tickets.it/film/85824",
+            "genre": ", Commedia",
+            "id": 85824,
+            "is3D": false,
+            "length": 111,
+            "playbill_mini_path": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/85824/18cfab8e-16ec-43d5-ad37-5b8a7e9f4556.jpg",
+            "playbill_path": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/85824/home_18cfab8e-16ec-43d5-ad37-5b8a7e9f4556.jpg",
+            "plot": "Colto in flagrante durante un tradimento Sergio (Edoardo Leo) ha un malore e finisce in coma. In sala d’attesa si ritrovano tre persone che avrebbero ottimi motivi per non volerlo più vedere: la sua compagna Gabriella (Claudia Gerini), l’ex moglie Alba (Giovanna Mezzogiorno) e il figlio Giulio (Biagio Venditti). Quando Sergio si risveglia è come un bambino nel corpo di un adulto: deve reimparare tutto da capo. E da uomo prepotente e anaffettivo si trasforma in un buffo eroe tragicomico che continua a ripetere di essere rinato, di essere finalmente in grado di amare. E’ proprio questa seconda improbabile infanzia finisce per insegnargli qualcosa che prima gli era sempre sfuggito: come voler bene alla sua complicata famiglia allargata.",
+            "technologies": [],
+            "title": "SE AMI QUALCUNO DILLO",
+            "url_trailer": "9yhpUge9Gkg"
+        }
+    ]
+}

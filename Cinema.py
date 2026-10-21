@@ -170,19 +170,27 @@ class Cinema:
             # Restituisci un XML di errore in caso di fallimento
             return f'<rss><channel><item><error>{e}</error></item></channel></rss>'
 
-    def _poll_data(self, http_url):
+    def _poll_data(self, source:str):
+        if not source.startswith("http"):
+            try:
+                with open(source, "r", encoding="utf-8") as f:
+                    return json.load(f)
+            except Exception as e:
+                self.logger.error(e)
+                return None
+
         try:
-            response = requests.get(http_url, timeout=5)
+            response = requests.get(source, timeout=5)
             response.raise_for_status()  # Solleva un'eccezione per errori HTTP (4xx o 5xx)
             
             return response.json()
             
         except requests.exceptions.RequestException as e:
-            error_message = f"Errore durante la richiesta HTTP all'URL {http_url}: {e}"
+            error_message = f"Errore durante la richiesta HTTP all'URL {source}: {e}"
             self.logger.error(error_message)
             return None
         except json.JSONDecodeError:
-            error_message = f"Errore di decodifica JSON dalla risposta dell'URL {http_url}"
+            error_message = f"Errore di decodifica JSON dalla risposta dell'URL {source}"
             self.logger.error(error_message)
             return None
         except Exception as e:

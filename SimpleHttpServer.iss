@@ -35,9 +35,11 @@ PrivilegesRequired=poweruser
 
 [Files]
 Source: "dist/{#MyAppExeName}"; DestDir: "{app}"; DestName: "{#MyAppExeName}"; Flags: replacesameversion
-Source: "config.ini"; DestDir: "{app}"
+Source: "config_orig.ini"; DestDir: "{app}"; DestName: "config.ini"; Flags: confirmoverwrite
 Source: "{#MyWebFolder}/*"; DestDir: "{app}/{#MyWebFolder}"; Flags: recursesubdirs
 Source: "Enycs_512.ico"; DestDir: "{app}"
+Source: "demo_films_future_or_running.json"; DestDir: "{app}"; Flags: confirmoverwrite
+Source: "demo_next.json"; DestDir: "{app}"; Flags: confirmoverwrite
 
 ;[UninstallRun]
 ;Filename: "{app}\{#MyAppExeName}"; Parameters: "stop"; Flags: waituntilterminated
@@ -60,8 +62,8 @@ Type: filesandordirs; Name: "{app}"
 Type: dirifempty; Name: "{#MyAppPublisher}"
 
 [Tasks]
-Name: "AvvioManuale"; Description: "Il servizio dovrà essere avviato manualmente"; Flags: exclusive
-Name: "AvvioAutomatico"; Description: "Il servizio verrà avviato automaticamente al boot"; Flags: exclusive unchecked
+Name: "AvvioManuale"; Description: "Il servizio dovrï¿½ essere avviato manualmente"; Flags: exclusive
+Name: "AvvioAutomatico"; Description: "Il servizio verrï¿½ avviato automaticamente al boot"; Flags: exclusive unchecked
 
 [Code]
 const
